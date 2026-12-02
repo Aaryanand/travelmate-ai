@@ -1,5 +1,5 @@
 
-const API_BASE = 'http://127.0.0.1:8000';
+const API_BASE = 'https://travelmate-ai-kiz3.onrender.com';
 
 const form = document.getElementById('trip-form');
 const promptInput = document.getElementById('trip-prompt');
