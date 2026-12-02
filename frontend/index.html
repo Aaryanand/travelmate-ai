@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TravelMate AI - plan your next journey with a personal AI travel assistant." />
+  <title>TravelMate AI | Your journey, simplified</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> travelmate<span class="brand-ai">AI</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#explore">Explore</a><a href="#assistant">AI planner</a><a href="#how">How it works</a>
+    </nav>
+    <a class="header-cta" href="#assistant">Plan a trip <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR PERSONAL AI TRAVEL COMPANION</div>
+        <h1>The world is yours.<br><span>We'll plan the way.</span></h1>
+        <p class="hero-lede">Tell us where you want to go. TravelMate brings your flights, stays, food and experiences together in one thoughtful plan.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#assistant">Plan my journey <span>→</span></a><a class="text-link" href="#explore">Explore destinations <span>↗</span></a></div>
+        <div class="trust-row"><div class="avatar-stack"><i>✈</i><i>⌂</i><i>♡</i></div><span>Less planning. More discovering.</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1200&q=85" alt="Beautiful mountain and lake travel destination" />
+        <div class="floating-note"><span class="note-icon">✦</span><div><strong>Your next story starts here</strong><small>One prompt. A whole trip.</small></div></div>
+        <div class="image-label"><span>✦</span> FIND YOUR SOMEWHERE</div>
+      </div>
+    </section>
+
+    <section class="planner-section" id="assistant">
+      <div class="section-heading"><div><div class="eyebrow">A SMARTER WAY TO TRAVEL</div><h2>Your trip, in one prompt.</h2></div><p>Share the little details. Our AI travel team will turn them into a trip you can make your own.</p></div>
+      <div class="planner-card">
+        <div class="planner-top"><div class="planner-icon">✦</div><div><strong>Ask your TravelMate</strong><small>Tell us about the journey you're dreaming of</small></div><span class="live-pill"><i></i> AI ASSISTANT</span></div>
+        <form id="trip-form">
+          <label class="sr-only" for="trip-prompt">Describe your trip</label>
+          <textarea id="trip-prompt" required minlength="5" maxlength="3000" placeholder="I want to visit Bali for 5 days with my family. Our budget is ₹1.5 lakh. We prefer a beachside stay, vegetarian food, sightseeing and cultural events..."></textarea>
+          <div class="form-grid">
+            
+<div class="field autocomplete-field">
+  <label for="origin">Starting from</label>
+  <div class="autocomplete-control">
+    <input
+      id="origin"
+      placeholder="e.g. Bengaluru"
+      autocomplete="off"
+      aria-autocomplete="list"
+      aria-controls="origin-suggestions"
+      aria-expanded="false"
+    />
+    <div id="origin-suggestions"
+         class="autocomplete-suggestions hidden"
+         role="listbox">
+    </div>
+  </div>
+</div>
+
+<div class="field autocomplete-field">
+  <label for="destination">Destination</label>
+  <div class="autocomplete-control">
+    <input
+      id="destination"
+      placeholder="e.g. Bali, Indonesia"
+      autocomplete="off"
+      aria-autocomplete="list"
+      aria-controls="destination-suggestions"
+      aria-expanded="false"
+    />
+    <div id="destination-suggestions"
+         class="autocomplete-suggestions hidden"
+         role="listbox">
+    </div>
+  </div>
+</div>
+            <div class="field"><label for="start-date">Start date</label><input id="start-date" type="date" /></div>
+            <div class="field"><label for="end-date">End date</label><input id="end-date" type="date" /></div>
+            <div class="field"><label for="travellers">Travellers</label><input id="travellers" type="number" min="1" max="20" value="2" /></div>
+            <div class="field"><label for="budget">Total budget</label><input id="budget" placeholder="e.g. ₹1,50,000" /></div>
+          </div>
+          <div class="planner-bottom"><span class="privacy-note">✧ Your plan is a starting point. Confirm prices with providers.</span><button class="button button-primary" id="plan-button" type="submit">Create my travel plan <span>→</span></button></div>
+        </form>
+      </div>
+      <div class="loading-state hidden" id="loading"><span class="spinner"></span><div><strong>Your travel team is on it...</strong><small>Coordinating flights, stays, food and experiences.</small></div></div>
+      <div id="results" class="results hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="section-heading"><div><div class="eyebrow">YOUR WORLD, YOUR WAY</div><h2>Explore every part of the trip.</h2></div><p>Prefer to plan things yourself? Browse each travel essential and choose the options that feel right.</p></div>
+      <div class="category-grid">
+        <article class="category-card"><div class="category-image"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80" alt="Airplane in the sky"><span>01</span></div><div class="category-content"><div class="category-icon">✈</div><h3>Flights</h3><p>Compare routes and discover ways to get there.</p><a target="_blank" rel="noopener" href="https://www.google.com/travel/flights">Explore flights ↗</a></div></article>
+        <article class="category-card"><div class="category-image"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Hotel swimming pool"><span>02</span></div><div class="category-content"><div class="category-icon">⌂</div><h3>Stays</h3><p>Find a welcoming hotel, resort or homestay.</p><a target="_blank" rel="noopener" href="https://www.booking.com/">Find your stay ↗</a></div></article>
+        <article class="category-card"><div class="category-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Restaurant dining table"><span>03</span></div><div class="category-content"><div class="category-icon">♡</div><h3>Eating options</h3><p>Taste local favourites and find food you'll love.</p><a target="_blank" rel="noopener" href="https://www.google.com/maps">Discover food ↗</a></div></article>
+        <article class="category-card"><div class="category-image"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=80" alt="Live outdoor music event"><span>04</span></div><div class="category-content"><div class="category-icon">✧</div><h3>Events & experiences</h3><p>Find local events, culture and memorable things to do.</p><a target="_blank" rel="noopener" href="https://www.ticketmaster.com/">Find experiences ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="how-section" id="how"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>From “let's go” to “we're here”.</h2><div class="steps"><article><span>01</span><div class="step-icon">✎</div><h3>Tell us your idea</h3><p>Share your destination, dates, budget and what you enjoy.</p></article><article><span>02</span><div class="step-icon">✦</div><h3>Meet your AI team</h3><p>Specialist agents work together to organise your options.</p></article><article><span>03</span><div class="step-icon">↗</div><h3>Choose and explore</h3><p>Review your itinerary and continue to trusted booking providers.</p></article></div></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span> travelmate<span class="brand-ai">AI</span></a><p>Thoughtful travel planning, powered by AI.</p><span>© 2026 TravelMate AI · Academic prototype</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
