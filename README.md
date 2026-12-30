@@ -10,7 +10,7 @@ travelmate-ai/
 │   ├── main.py
 │   ├── requirements.txt
 │   └── .env.example
-├── frontend/
+├── frontend/ 
 │   ├── index.html
 │   ├── styles.css
 │   └── app.js
